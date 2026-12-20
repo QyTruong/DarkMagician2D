@@ -718,13 +718,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage:
-    _baseValue: 20
+    _baseValue: 10
     modifiedValues: 
   defence:
     _baseValue: 0
     modifiedValues: 
   health:
-    _baseValue: 100
+    _baseValue: 120
     modifiedValues: 
   currentHealth: 0
 --- !u!1 &519420028
@@ -9431,7 +9431,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damage:
-    _baseValue: 0
+    _baseValue: 15
     modifiedValues: 
   defence:
     _baseValue: 0
